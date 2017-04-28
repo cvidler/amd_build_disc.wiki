@@ -3,7 +3,8 @@
 Writing the ISO to a USB drive will enable you to install directly from the USB without a disc.
 
 ## Windows
-tba
+Use the utility [Win32 Disk Image](https://sourceforge.net/projects/win32diskimager/) to write the ISO file to a USB drive.
+
 
 ## Linux
 You'll need root/sudo access to write the image to a USB drive.
