@@ -1,4 +1,4 @@
-# AMD Build Disc - Create a USB Drive
+# Create a USB Drive
 
 Writing the ISO to a USB drive will enable you to install directly from the USB without a disc.
 
