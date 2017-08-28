@@ -6,6 +6,9 @@ Writing the ISO to a USB drive will enable you to install directly from the USB 
 Use the utility [Win32 Disk Image](https://sourceforge.net/projects/win32diskimager/) to write the ISO file to a USB drive.
 
 
+Note: There's a similar application called Rufus, it's known to NOT work, it makes its' own changes the ISO (creating a new file system) as it is written to the USB drive which prevents it from booting.
+
+
 ## Linux
 You'll need root/sudo access to write the image to a USB drive.
 **Warning:** This process can destroy your system if you get the wrong device node, it'll also completely overwrite the target USB drive. **backup backup backup**.
