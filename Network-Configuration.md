@@ -1,5 +1,9 @@
 Recent versions of the AMD software have removed the network configuration features from `rtminst`.
 
+# CentOS Build
+
+You can use the command `nmtui` to start a text interface to configure the communications port.
+
 # Know your interface
 Commands
 
