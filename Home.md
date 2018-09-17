@@ -15,9 +15,9 @@ Boot your server, you will most likely need to press a hot key (typically ESC, F
 
 Choose your chosen image type from the boot menu, something like CDROM, USB Key, USB Drive etc.
 
-Next you'll be prompted with the option to install a DCRUM AMD.
+Next you'll be prompted with the option to install a DCRUM AMD/Dynatrace NAM Probe.
 
-WARNING: Continuing will erase all partitions on the server and install Red Hat Linux causing data loss, ensure you're on the correct server.
+WARNING: Continuing will erase all partitions on the server and install Red Hat/CentOS Linux causing data loss, ensure you're on the correct server.
 
 The installation is entirely scripted and should not require any input, it'll take a few minutes depending on the speed of the server, and your chosen image source. Local DVD and USB drive are pretty fast, remote ISO is dependent on network speed.
 
