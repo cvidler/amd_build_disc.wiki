@@ -1,3 +1,5 @@
+**Note:** this is outdated, now use the [[installamd.sh|install-script]] script to take care of all of this.
+
 There's some new gotcha's with NAM 2018 Probe installations.
 
 * SP2 changes the names of the license type options,
